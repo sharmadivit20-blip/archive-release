@@ -41,7 +41,7 @@ The application stores normalized notes, findings, review, decision, and stage e
 | POST /api/cases/{id}/advance | Claim the stage named in the request |
 | POST /api/cases/{id}/decision | Record an explicit approval or rejection with a note. Approval requires three operator attestations |
 
-POST requests require the `X-Archive-Action: 1` header. Packet and decision requests use `application/json`. The API returns 409 for conflicting transitions, 404 for unknown cases, and 422 for invalid data. Inference failures leave the current stage available for retry and increment a counter.
+POST requests require the `X-Archive-Action: 1` header. Packet and decision requests use `application/json`. The API returns 409 for conflicting transitions, 404 for unknown cases, and 422 for invalid data. Inference failures leave the current stage available for retry and increment a counter. Server logs identify the case, stage, and exception class without logging any of the source notes or model output. The workbench displays evidence quotations for clear and held findings. An unknown finding displays its status and the original source for manual review.
 
 ### Trust boundaries
 

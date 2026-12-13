@@ -39,4 +39,4 @@ The three false-ready cases involved rights pending for a track (10), an exclude
 
 ## Reproduction and artifacts
 
-The repository includes the three benchmark commands in its README, the named inputs in `archive_release/benchmark.py`, row-by-row outputs in `results/`, eight unit and API checks, and a Chromium browser walkthrough. See the [architecture](ARCHITECTURE.md) for transition invariants and the [design research](DESIGN_RESEARCH.md) for related systems and role research.
+The repository includes the three benchmark commands in its README, the named inputs in `archive_release/benchmark.py`, row-by-row outputs in `results/`, unit and API checks, and a Chromium browser walkthrough. See the [architecture](ARCHITECTURE.md) for transition invariants and the [design research](DESIGN_RESEARCH.md) for the project’s scope and related systems.

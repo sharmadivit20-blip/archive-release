@@ -86,7 +86,9 @@ function show(record) {
     const finding = record.findings?.findings.find(item => item.kind === kind);
     const disclosure = element("details","");
     disclosure.append(element("summary", label + (finding ? " · " + finding.signal : "")));
-    if (finding?.quote) disclosure.append(element("blockquote", finding.quote));
+    if (finding?.signal !== "unknown" && finding?.quote) {
+      disclosure.append(element("blockquote", finding.quote));
+    }
     disclosure.append(element("p", source?.text || "Source missing."));
     detail.append(disclosure);
   }

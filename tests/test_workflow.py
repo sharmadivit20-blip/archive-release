@@ -73,7 +73,10 @@ class WorkflowTest(unittest.TestCase):
                     {"kind": kind, "signal": "clear", "quote": "Made up."} for kind in EXACT_CLEAR
                 ])
 
-        failed = self.store.advance(self.case_id, Ungrounded())
+        with self.assertLogs("archive_release.store", level="WARNING") as logs:
+            failed = self.store.advance(self.case_id, Ungrounded())
+        self.assertIn("extract (ValueError)", logs.output[0])
+        self.assertNotIn("Made up.", logs.output[0])
         self.assertEqual((failed["stage"], failed["failures"]), ("extract", 1))
         self.assertIsNone(failed["findings"])
         self.assertEqual(self.store.advance(self.case_id, self.model)["stage"], "review")

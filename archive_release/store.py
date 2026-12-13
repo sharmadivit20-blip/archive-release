@@ -2,11 +2,15 @@
 from contextlib import contextmanager
 from datetime import datetime, timezone
 import json
+import logging
 import sqlite3
 import time
 import uuid
 
 from .domain import KINDS, Decision, Findings, Packet, Review
+
+
+logger = logging.getLogger(__name__)
 
 
 class Conflict(Exception):
@@ -28,6 +32,7 @@ class Store:
                     seq INTEGER PRIMARY KEY, case_id TEXT NOT NULL REFERENCES cases(id),
                     at TEXT NOT NULL, event TEXT NOT NULL
                 );
+                CREATE INDEX IF NOT EXISTS events_by_case ON events(case_id, seq);
             """)
 
     @contextmanager
@@ -126,7 +131,11 @@ class Store:
                     result = Review(verdict="hold", reason="Release evidence is incomplete or flagged.")
                 stage = "ready" if result.verdict == "recommend" else "held"
                 event = "Review checkpoint saved"
-        except Exception:
+        except Exception as error:
+            logger.warning(
+                "Case %s failed during %s (%s)",
+                case_id, row["stage"], type(error).__name__,
+            )
             with self.connection(write=True) as db:
                 changed = db.execute(
                     """UPDATE cases SET failures=failures+1, lease=NULL, lease_until=NULL

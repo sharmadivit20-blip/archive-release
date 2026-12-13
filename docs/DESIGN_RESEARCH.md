@@ -1,24 +1,17 @@
-# Design research
+# Design decisions
 
-[Attention Dynamics](https://github.com/sharmadivit20-blip/attention-dynamics/tree/1bfc89e) demonstrates recommendation modeling, simulation, and a MovieLens backtest. [Watch Time Audit](https://github.com/sharmadivit20-blip/watch-time-audit/tree/373d8e2) demonstrates event ingestion, SQL analytics, experimental design, and an interactive report. For a third project, I chose a transactional review application to add model integration, operational state, and recovery evidence. The recording and metadata handoff is the concrete domain.
+At Virginia Tech's Institute for Creativity, Arts, and Technology, I organize recordings, track their metadata, and investigate missing archive files. That work prompted a question for this project: when a recording is handed off, can the reviewer see which release requirements are supported and which still need a person to check? The workbench uses fictional notes for three distinct checks: participant consent, distribution rights, and technical verification.
 
-| Concept | Decision |
+## Why this workflow
+
+| Decision | Tradeoff |
 |---|---|
-| Archive release desk | Each case has a concrete disposition, inspectable sources, reversible review stages, and a final approval boundary. |
-| General-purpose document assistant | Retrieval and question answering would give weaker evidence of durable workflow behavior. |
-| Recruiting or outreach automation | Candidate data and external actions would increase privacy and evaluation burdens while making a portfolio demo harder to reproduce. |
+| Keep the source notes alongside each finding | A quote is fast to inspect. Its full source is necessary when a short excerpt leaves out a condition or correction. |
+| Make the review a second, bounded call | A single veto is easy to evaluate against the original extraction. Both calls share model weights and can miss the same evidence. |
+| Persist each stage in SQLite | A retry can pick up from the last committed stage. The database fits a local workbench operated by one person. |
+| Require an operator to attest to each criterion | The reviewer sees the model's recommendation, and only the operator can record the final approval. |
 
-| Role reviewed | Portfolio connection |
-|---|---|
-| [OCBridge.ai Applied AI & Data Infrastructure](https://career.ucf.edu/jobs/ocbridge-ai-applied-ai-data-infra-intern/) | Typed ingestion and validation, infrastructure for model-driven workflows, and reviewable records. |
-| [Arrivolution AI & Automation](https://careerservices.nsu.edu/jobs/arrivolution-go-to-market-engineer-intern-ai-automation/) | Turning a domain handoff into a repeatable workflow with explicit exception routing. |
-| [FlexGen AI/ML Software Engineering](https://career.calvin.edu/jobs/flexgen-software-engineering-intern-ai-ml-summer-2027/) | Applied ML software, integration testing, and diagnosing failures in operational flows. |
-| [Prompt Driven AI Engineering](https://careers.sdstate.edu/jobs/prompt-driven-ai-engineering-intern/) | Model integration, workflow implementation and reliability tests. |
-| [GEICO TDP Software and AI](https://geico.wd1.myworkdayjobs.com/en-US/External/job/TDP-Software-and-AI-Internship_R0067024) | API design, state transitions, business constraints, and verification. |
-| [OpenSesame Software Engineering](https://job-boards.greenhouse.io/opensesame/jobs/8418272) | An end-to-end product with a verified browser workflow and an applied AI feature. |
-| Thrive.exe | A public role description could not be verified. No role-specific requirement was inferred. |
-
-### Prior work and alternatives
+## Related approaches
 
 - [Anthropic, Building Effective Agents](https://www.anthropic.com/research/building-effective-agents). The evaluator pattern motivated separating the extraction and review roles. This system executes one bounded review instead of an iterative rewrite loop.
 - [LangGraph, Thinking in LangGraph](https://docs.langchain.com/oss/javascript/langgraph/thinking-in-langgraph). Persistence and interrupts motivate the checkpoint and operator-decision boundaries. A small fixed state machine keeps the transaction invariants visible in SQL.

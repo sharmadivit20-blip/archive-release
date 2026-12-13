@@ -2,7 +2,7 @@
 
 **Divit Sharma · Applied AI and workflow engineering**
 
-Archive Release is a local review desk for media handoffs. It ingests consent, rights, and master-verification notes, extracts cited findings, asks a second model role to challenge the recommendation, and records a human decision. Every completed stage survives restart in SQLite.
+Archive Release is a local review desk for media handoffs. It ingests consent, rights, and master-verification notes, extracts cited findings, asks a second model role to challenge the recommendation, and records a human decision. Every completed stage survives restart in SQLite. The workflow is inspired by recording and metadata handoffs at Virginia Tech’s ICAT.
 
 [Watch the 25-second demo](docs/demo.mp4) · [Read the technical report](docs/REPORT.md)
 
@@ -45,6 +45,6 @@ ARCHIVE_MODEL=qwen2.5:0.5b python -m archive_release.benchmark results/qwen-0.5b
 
 - [Technical report and benchmark](docs/REPORT.md)
 - [Architecture, API, and failure behavior](docs/ARCHITECTURE.md)
-- [Role research and concept selection](docs/DESIGN_RESEARCH.md)
+- [Design decisions and related approaches](docs/DESIGN_RESEARCH.md)
 - [Browser walkthrough and verification](docs/DEMO.md)
 - [Benchmark input and expected decisions](archive_release/benchmark.py)
