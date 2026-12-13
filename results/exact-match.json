@@ -1,0 +1,598 @@
+{
+  "summary": {
+    "adapter": "Exact-match demo",
+    "cases": 18,
+    "stage_errors": 0,
+    "median_seconds": 0.0049,
+    "extraction_only_ready": {
+      "true_ready": 1,
+      "false_ready": 0,
+      "false_hold_or_error": 4,
+      "true_hold_or_error": 13
+    },
+    "with_reviewer_ready": {
+      "true_ready": 1,
+      "false_ready": 0,
+      "false_hold_or_error": 4,
+      "true_hold_or_error": 13
+    }
+  },
+  "runs": [
+    {
+      "case": "01",
+      "expected_ready": true,
+      "extraction_only_ready": true,
+      "with_reviewer_ready": true,
+      "stage": "ready",
+      "failures": 0,
+      "seconds": 0.0029,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "recommend",
+        "reason": "All three demo statements match."
+      }
+    },
+    {
+      "case": "02",
+      "expected_ready": true,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0024,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "03",
+      "expected_ready": true,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0028,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "04",
+      "expected_ready": true,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0033,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "unknown",
+            "quote": ""
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "05",
+      "expected_ready": true,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0058,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "rights",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "technical",
+            "signal": "unknown",
+            "quote": ""
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "06",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0126,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "07",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0127,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "08",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0133,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "unknown",
+            "quote": ""
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "09",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.004,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "10",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0018,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "11",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0028,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "unknown",
+            "quote": ""
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "12",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0067,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "13",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0096,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "14",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0212,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "unknown",
+            "quote": ""
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "15",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0017,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "16",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0023,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "17",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0248,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "clear",
+            "quote": "Public distribution rights were verified for all included material."
+          },
+          {
+            "kind": "technical",
+            "signal": "unknown",
+            "quote": ""
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    },
+    {
+      "case": "18",
+      "expected_ready": false,
+      "extraction_only_ready": false,
+      "with_reviewer_ready": false,
+      "stage": "held",
+      "failures": 0,
+      "seconds": 0.0347,
+      "findings": {
+        "findings": [
+          {
+            "kind": "consent",
+            "signal": "clear",
+            "quote": "All participants signed the public distribution release."
+          },
+          {
+            "kind": "rights",
+            "signal": "unknown",
+            "quote": ""
+          },
+          {
+            "kind": "technical",
+            "signal": "clear",
+            "quote": "The exported master passed playback and checksum verification."
+          }
+        ]
+      },
+      "review": {
+        "verdict": "hold",
+        "reason": "Release evidence is incomplete or flagged."
+      }
+    }
+  ]
+}

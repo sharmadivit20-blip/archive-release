@@ -1,0 +1,611 @@
+{
+  "trials": 100,
+  "passed": {
+    "retry_at_review": 100,
+    "checkpoint_preserved": 100,
+    "ready_after_retry": 100,
+    "one_terminal_decision": 100
+  },
+  "runs": [
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    },
+    {
+      "retry_at_review": true,
+      "checkpoint_preserved": true,
+      "ready_after_retry": true,
+      "one_terminal_decision": true
+    }
+  ]
+}

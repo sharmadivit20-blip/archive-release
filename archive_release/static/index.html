@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archive Release · Review desk</title><link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script></head>
+<body>
+<header><div class="brand"><span aria-hidden="true">AR</span><strong>Archive Release</strong></div><span id="mode"></span></header>
+<main>
+<div class="intro"><h1>Release review desk</h1><p>Review consent, distribution rights, and the exported master before recording a release decision.</p></div>
+<p id="message" role="status" hidden></p>
+<div class="layout">
+<aside><div class="panel"><h2>Case queue</h2><button id="new" type="button">New case</button><ul id="cases"></ul></div></aside>
+<section class="panel" id="workspace">
+<form id="intake">
+<h2>New release case</h2><div class="samples"><button type="button" id="complete">Load complete sample</button><button type="button" id="incomplete">Load held sample</button></div>
+<label>Case title<input name="title" maxlength="100" required></label>
+<label>Participant consent<textarea name="consent" maxlength="1800" rows="3"></textarea></label>
+<label>Distribution rights<textarea name="rights" maxlength="1800" rows="3"></textarea></label>
+<label>Master verification<textarea name="technical" maxlength="1800" rows="3"></textarea></label>
+<button class="primary" type="submit">Save case</button>
+</form>
+<div id="detail" hidden></div>
+</section>
+</div>
+</main>
+<footer>Divit Sharma</footer>
+</body></html>
